@@ -25,7 +25,7 @@ t = theta * 180;
 p = P( energy, theta );
 plot( t / pi, p )
 xlabel( 'angle / degrees' )
-ylabel( 'energy / keV' )
+ylabel( 'energy scattered photon / energy incident photon' )
 legend( l )
 
 
@@ -34,7 +34,7 @@ t = theta * 180;
 dcs = KN_diff_cs( energy, theta );
 plot( t / pi, dcs )
 xlabel( 'angle / degrees' )
-ylabel( 'energy / keV' )
+ylabel( 'differential corss section' )
 legend( l )
 
 figure( 'Name', 'Klein-Nishina differential cross section: polarplot' )

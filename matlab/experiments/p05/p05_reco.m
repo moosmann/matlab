@@ -38,9 +38,9 @@ dbstop if error
 % Just copy parameter and set quick switch to 1
 par.quick_switch = 1;
 
-par.raw_bin = 2;
-par.proj_range = 1;
-par.ref_range = 1;
+par.raw_bin = 4;
+par.proj_range = 2;
+par.ref_range = 2;
 par.visual_output = 1; 
 interactive_mode.rot_axis_pos = 1; 
 write.to_scratch = 1;

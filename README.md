@@ -1,5 +1,5 @@
 # matlab
-MATLAB scripts and functions
+MATLAB tools for the processing of micro-tomography data.
 
 Installation of reconstruction routine for micro-tomography data
 acquired at the P05 imaging beamline (IBL) or P07 high energy material
@@ -89,8 +89,7 @@ Helmholtz-Zentrum Hereon.
     - Click 'RUN' button in editor tab
     - Hit 'F5' key when cursor focus is in the 'p05_reco.m' file
     
-
-    (3.6) Optinal: The reconstruction can be automatically looped over
+    (3.6) Optional: The reconstruction can be automatically looped over
     all data sets acquired during a beamtime and/or over different
     reconstruction parameters. How to set up a loop script to
     reconstruct several data sets:

@@ -1,4 +1,4 @@
-function [transmission, mac_tab, eac_tab, energy_tab, density, mat_const] = nist( element, energy_eV, thickness_m, show_plot )
+function [transmission, mac_tab, eac_tab, energy_tab, density, mat_const] = nist( element, energy_eV, thickness_m, density_kg_m3, show_plot )
 % Return element specific interpolated transmission, the tabulated mass
 % attenuation coefficients and tabulated energy absorption coefficient with
 % according tabulated energies, the density and further material constants
@@ -36,6 +36,9 @@ if nargin < 3
     thickness_m = [10 100 1000] * 1e-3; % m
 end
 if nargin < 4
+    density_kg_m3 = [];
+end
+if nargin < 5
     show_plot = 0;
 end
 
@@ -68,7 +71,11 @@ if isempty( energy_tab )
 end
 
 % density in kg / m^3
-density = 1000 * c{6}(m);
+if isempty(density_kg_m3)
+    density = 1000 * c{6}(m);
+else
+    density = density_kg_m3;
+end
 
 if min( energy_eV ) < min( energy_tab )
     warning( 'Queried energy, %g eV, is below NIST tabulated values i.e. in [%g %g] eV', min( energy_eV ), min( energy_tab ), max( energy_tab ) )
